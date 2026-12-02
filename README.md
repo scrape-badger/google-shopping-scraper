@@ -155,7 +155,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (580 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (484 KB)
 
 ### Search products in another country
 
@@ -192,7 +192,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search-uk.mjs) · [cURL](examples/curl/search-uk.sh) · [Output sample](output-samples/search-uk.json) (1287 KB)
+[Node.js](examples/nodejs/search-uk.mjs) · [cURL](examples/curl/search-uk.sh) · [Output sample](output-samples/search-uk.json) (1272 KB)
 
 ### Get product details with offers
 
@@ -236,7 +236,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/product-detail.mjs) · [cURL](examples/curl/product-detail.sh) · [Output sample](output-samples/product-detail.json) (31 KB)
+[Node.js](examples/nodejs/product-detail.mjs) · [cURL](examples/curl/product-detail.sh) · [Output sample](output-samples/product-detail.json) (30 KB)
 
 ### Get every seller's offer by catalog ID
 
@@ -273,7 +273,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/offers-catalog.mjs) · [cURL](examples/curl/offers-catalog.sh) · [Output sample](output-samples/offers-catalog.json) (68 KB)
+[Node.js](examples/nodejs/offers-catalog.mjs) · [cURL](examples/curl/offers-catalog.sh) · [Output sample](output-samples/offers-catalog.json) (65 KB)
 
 ## Example output
 
@@ -285,33 +285,33 @@ A real response from `GET /v1/google/shopping/search`, trimmed to the first item
     {
       "position": 1,
       "rank": 1,
-      "product_id": "6160163088521488758",
-      "gpcid": "6160163088521488758",
-      "catalog_id": "8421846811763336485",
-      "image_docid": "5115378135087284096",
-      "headline_offer_docid": "8582970619794559398",
-      "mid": "576462576484157035",
-      "title": "Bose QuietComfort Noise Cancelling Headphones",
+      "product_id": "1112363772895043471",
+      "gpcid": "1112363772895043471",
+      "catalog_id": "4602286582194268609",
+      "image_docid": "27373021539669613",
+      "headline_offer_docid": "5698518126523340855",
+      "mid": "576462749638649544",
+      "title": "Anker Soundcore Q20i Hybrid Active Noise Cancelling Headphones",
       "price": {
-        "value": 165.75,
+        "value": 39.99,
         "currency": "USD",
-        "extracted": "$165.75"
+        "extracted": "$39.99"
       },
-      "extracted_price": 165.75,
-      "old_price": null,
-      "old_price_extracted": null,
-      "on_sale": false,
-      "tag": null,
-      "rating": 4.6,
-      "reviews": "7.3K",
-      "reviews_count": 7300,
-      "source": "eBay",
+      "extracted_price": 39.99,
+      "old_price": "$70",
+      "old_price_extracted": 70.0,
+      "on_sale": true,
+      "tag": "42% OFF",
+      "rating": 4.8,
+      "reviews": "8.1K",
+      "reviews_count": 8100,
+      "source": "soundcore US",
       "source_icon": null,
-      "thumbnail": "data:image/webp;base64,UklGRlgmAABXRUJQVlA4IEwmAADQ0wCdASq2AZIBPj0cjUSiIaEjonDqIHAHiWlu4XN+Aq78d6Ymwf1qbTy3+63f+j9cOPGr80+yvin6Ofdfuj8Y+Je0/+afiL9Z/a/b1288Aj8h/ov+n/ND8xuaQAZ9af+N9wHyrfZ/8z00/iP9f5uP+v8s7xQfQvYI/on93/83+…",
+      "thumbnail": "data:image/webp;base64,UklGRg4yAABXRUJQVlA4IAIyAABw9gCdASq2AZIBPj0cjEQiIaeS2fU4eAPEtLdwujMAlilqHL0vOiDPP8a/1Phv50Pjfur/hOfh2R5j/zb8mfsP7p7X+3HgEflv9O/1n5a/ljzLM5/qL98v9l/ifyW+LH8//s+lP2f/63uA/0P+5f8L+4+5v/i8TP8x/0PYF/nv9…",
       "link": null,
-      "product_link": "https://www.google.com/shopping/product/6160163088521488758?gl=us&hl=en",
-      "page_token": "eyJjYXRhbG9nX2lkIjoiODQyMTg0NjgxMTc2MzMzNjQ4NSIsImRvbWFpbiI6Imdvb2dsZS5jb20iLCJnbCI6InVzIiwiZ3BjaWQiOiI2MTYwMTYzMDg4NTIxNDg4NzU4IiwiaGVhZGxpbmVfb2ZmZXJfZG9jaWQiOiI4NTgyOTcwNjE5Nzk0NTU5Mzk4IiwiaGwiOiJlbiIsImltYWdlX2RvY2lk…",
-      "scrapebadger_product_detail_link": "/v1/google/products/detail?page_token=eyJjYXRhbG9nX2lkIjoiODQyMTg0NjgxMTc2MzMzNjQ4NSIsImRvbWFpbiI6Imdvb2dsZS5jb20iLCJnbCI6InVzIiwiZ3BjaWQiOiI2MTYwMTYzMDg4NTIxNDg4NzU4IiwiaGVhZGxpbmVfb2ZmZXJfZG9jaWQiOiI4NTgyOTcwNjE5Nzk0NT…",
+      "product_link": "https://www.google.com/shopping/product/1112363772895043471?gl=us&hl=en",
+      "page_token": "eyJjYXRhbG9nX2lkIjoiNDYwMjI4NjU4MjE5NDI2ODYwOSIsImRvbWFpbiI6Imdvb2dsZS5jb20iLCJnbCI6InVzIiwiZ3BjaWQiOiIxMTEyMzYzNzcyODk1MDQzNDcxIiwiaGVhZGxpbmVfb2ZmZXJfZG9jaWQiOiI1Njk4NTE4MTI2NTIzMzQwODU1IiwiaGwiOiJlbiIsImltYWdlX2RvY2lk…",
+      "scrapebadger_product_detail_link": "/v1/google/products/detail?page_token=eyJjYXRhbG9nX2lkIjoiNDYwMjI4NjU4MjE5NDI2ODYwOSIsImRvbWFpbiI6Imdvb2dsZS5jb20iLCJnbCI6InVzIiwiZ3BjaWQiOiIxMTEyMzYzNzcyODk1MDQzNDcxIiwiaGVhZGxpbmVfb2ZmZXJfZG9jaWQiOiI1Njk4NTE4MTI2NTIzMz…",
       "delivery": "Free delivery",
       "return_policy": null,
       "extensions": []
